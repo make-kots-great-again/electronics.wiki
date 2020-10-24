@@ -19,3 +19,16 @@
       > :warning: cette étape peut prendre jusqu'à 45s.
 
    :bulb: A tout moment vous pouvez revenir au point (1) en maintenant le bouton appuyé plus de **3s**. 
+## Ajouter la quantité d'un produit que l'on ajoute 
+
+### Choisir la quantité d'un produit
+
+- Tourner l'encodeur rotatif dans le sens horloger pour diminuer la quantité 
+
+- Tourner l'encodeur rotatif dans le sens anti-horloger pour augmenter la quantité 
+
+### Confirmation
+
+- appuyer sur l'encodeur rotatif pour confirmer la quantité
+
+- maintenir pendant 2 secondes sur l'encodeur rotatif pour annuler et réinitialiser la quantité
