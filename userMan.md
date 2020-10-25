@@ -19,16 +19,18 @@
       > :warning: cette étape peut prendre jusqu'à 45s.
 
    :bulb: A tout moment vous pouvez revenir au point (1) en maintenant le bouton appuyé plus de **3s**. 
-## Ajouter la quantité d'un produit que l'on ajoute 
+## Ajouter d'un produit 
 
-### Choisir la quantité d'un produit
+   Lorsque vous aurez scanné un produit, le système vous demandera de mettre la quantité que vous souhaitez ajouter à la Réserve :
+   
+   1. **Choix de la quantité**
+      > Tourner l'encodeur rotatif dans le sens horloger. :point_right: augmente la quantité.
 
-- Tourner l'encodeur rotatif dans le sens horloger pour diminuer la quantité 
+      > Tourner l'encodeur rotatif dans le sens anti-horloger. :point_right: diminuer la quantité.
 
-- Tourner l'encodeur rotatif dans le sens anti-horloger pour augmenter la quantité 
+   2. **mise en place d'une date de péremption moyen au produit ajouté**
+      > Tourner l'encodeur rotatif dans le sens horloger. :point_right: augmente le temps de péremption d'un produit.
 
-### Confirmation
+      > Tourner l'encodeur rotatif dans le sens anti-horloger. :point_right: diminuer le temps de péremption d'un produit.
 
-- appuyer sur l'encodeur rotatif pour confirmer la quantité
-
-- maintenir pendant 2 secondes sur l'encodeur rotatif pour annuler et réinitialiser la quantité
+   :bulb: le temps de péremption que l'utilisateur ajoute est en jour. 
