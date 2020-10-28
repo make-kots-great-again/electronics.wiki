@@ -19,6 +19,8 @@
       > :warning: cette étape peut prendre jusqu'à 45s.
 
    :bulb: A tout moment vous pouvez revenir au point (1) en maintenant le bouton appuyé plus de **3s**. 
+
+   
 ## Ajouter la quantité d'un produit que l'on ajoute 
 
 ### Choisir la quantité d'un produit
