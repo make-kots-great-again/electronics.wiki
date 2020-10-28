@@ -1,7 +1,9 @@
 # Bienvenu dans la wiki du repo Electronics
+ 
+## Exemples d'utilisations :
 
-## Exemple de connection automatique réussie :
+- **Connection automatique réussie :**
 ![connSuc](img/ConnSucces.gif)
 
-## Exemple de connection manuelle échouée :
+- **Connection manuelle échouée :**
 ![connFail](img/ConnFailed.gif)
