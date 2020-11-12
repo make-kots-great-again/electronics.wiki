@@ -2,8 +2,8 @@
  
 ## Exemples d'utilisations :
 
-- **Connection automatique réussie :**
+### Connection automatique réussie :
 ![connSuc](img/ConnSucces.gif)
 
-- **Connection manuelle échouée :**
+### Connection manuelle échouée :
 ![connFail](img/ConnFailed.gif)
